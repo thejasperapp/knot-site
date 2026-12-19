@@ -1,4 +1,4 @@
-/* Knot site â motion and small interactions. No libraries, no tracking. */
+/* Knot site — motion and small interactions. No libraries, no tracking. */
 (function () {
   'use strict';
 
@@ -131,7 +131,7 @@
     storyScroll();
   }
 
-  /* ---------------- the âK palette ---------------- */
+  /* ---------------- the ⌘K palette ---------------- */
   var palette = document.getElementById('palette');
   if (palette) {
     var input = palette.querySelector('.palette-input');
